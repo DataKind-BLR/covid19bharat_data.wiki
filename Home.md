@@ -5,12 +5,11 @@
 * Abstraction Level: Nation (India) only
 * Extraction Process: Manual
 
-
 ### New_MOHFW_Sheet
 * Description: Vaccination data pulled from MoHFW website PDF files
 * Abstraction Level: State level & Nation (India) level shown as "Total"
 * Extraction Process: Automated (see code)
-* Source: https://www.mohfw.gov.in/pdf/CummulativeCovidVaccinationReport/....
+* Source: `https://www.mohfw.gov.in/pdf/CummulativeCovidVaccinationReport/....`
 
 ### StateWise_Vaccination_Cowin
 * Description: Vaccination data pulled from Cowin Website
